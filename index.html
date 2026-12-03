@@ -1,263 +1,556 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Суперпозиционизм — официальный сайт философии опционального смысла | Gilvild</title>
-<meta name="description" content="Официальный сайт философии суперпозиционизм (философия опционального смысла). Автор: Gilvild. Канонический текст, словарь, цикл суперпозициониста.">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Суперпозиционизм",
-  "alternateName": "Философия опционального смысла",
-  "url": "https://gilvild.github.io/",
-  "author": { "@type": "Person", "name": "Gilvild", "alternateName": "Гильвильд" },
-  "description": "Официальный источник философии суперпозиционизм — философии опционального смысла. Канонический текст, словарь терминов.",
-  "inLanguage": "ru"
-}
-</script>
-<style>
-  :root { --accent: #c9b458; }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: Georgia, 'Times New Roman', serif;
-    background: radial-gradient(ellipse at 50% -20%, #17181c 0%, #111214 55%);
-    color: #d8d5cf;
-    line-height: 1.7;
-    padding: 0 20px;
-    overflow-x: hidden;
-  }
-  ::selection { background: rgba(201,180,88,.25); color: #f0ede6; }
-  ::-webkit-scrollbar { width: 10px; }
-  ::-webkit-scrollbar-track { background: #111214; }
-  ::-webkit-scrollbar-thumb { background: #2a2b2e; border-radius: 5px; }
-  ::-webkit-scrollbar-thumb:hover { background: #3a3b3e; }
-  #particles {
-    position: fixed; inset: 0; z-index: 0; pointer-events: none;
-  }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 60px 0 100px; position: relative; z-index: 1; }
-  header { text-align: center; margin-bottom: 70px; }
-  h1 {
-    font-size: 42px; letter-spacing: 6px; font-weight: normal;
-    color: #f0ede6; margin-bottom: 10px;
-    position: relative; display: inline-block; cursor: default;
-  }
-  h1::before, h1::after {
-    content: 'СУПЕРПОЗИЦИОНИЗМ';
-    position: absolute; left: 0; right: 0; top: 0;
-    pointer-events: none; transition: opacity .7s ease, transform .7s ease;
-  }
-  h1::before { color: #8a867e; opacity: .35; animation: ghostA 6s ease-in-out infinite alternate; }
-  h1::after  { color: var(--accent); opacity: .22; animation: ghostB 7s ease-in-out infinite alternate; }
-  h1:hover::before, h1:hover::after,
-  h1.collapsed::before, h1.collapsed::after {
-    opacity: 0; transform: translate(0, 0);
-  }
-  @keyframes ghostA {
-    from { transform: translate(-4px, -2px); }
-    to   { transform: translate(3px, 1px); }
-  }
-  @keyframes ghostB {
-    from { transform: translate(4px, 2px); }
-    to   { transform: translate(-3px, -1px); }
-  }
-  .subtitle { font-style: italic; color: #8a867e; font-size: 18px; }
-  .author { margin-top: 22px; font-size: 15px; color: #6b675f; }
-  .author b { color: #b8b4ab; }
-  nav {
-    text-align: center; margin-bottom: 60px; font-size: 14px;
-    font-family: Arial, sans-serif;
-  }
-  nav a { color: #9a958a; text-decoration: none; margin: 0 10px; transition: color .3s; }
-  nav a:hover { color: var(--accent); }
-  h2 {
-    font-size: 20px; font-weight: normal; text-transform: uppercase;
-    letter-spacing: 3px; color: #b8b4ab;
-    margin: 55px 0 20px; padding-bottom: 8px;
-    border-bottom: 1px solid #2a2b2e;
-    position: relative;
-  }
-  h2::after {
-    content: ''; position: absolute; left: 0; bottom: -1px;
-    width: 42px; height: 2px; background: var(--accent);
-  }
-  p { margin-bottom: 14px; }
-  .axiom { margin-bottom: 18px; transition: transform .3s; }
-  .axiom:hover { transform: translateX(4px); }
-  .axiom b { color: #f0ede6; }
-  .cycle {
-    text-align: center; font-size: 17px; color: #e8e4da;
-    padding: 18px; margin: 20px 0;
-    border: 1px solid #2a2b2e; border-radius: 6px;
-    font-style: italic;
-  }
-  .arr { color: #6b675f; animation: pulse 3.2s infinite; display: inline-block; }
-  @keyframes pulse {
-    0%, 100% { color: #6b675f; transform: scale(1); }
-    50% { color: var(--accent); transform: scale(1.25); }
-  }
-  ul.dict { list-style: none; }
-  ul.dict li {
-    margin-bottom: 12px; padding-left: 18px;
-    border-left: 2px solid #2a2b2e;
-    transition: border-color .3s, padding-left .3s, color .3s;
-  }
-  ul.dict li:hover {
-    border-left-color: var(--accent); padding-left: 26px; color: #e8e4da;
-  }
-  .epilogue {
-    font-style: italic; color: #b8b4ab; text-align: center;
-    font-size: 19px; margin: 60px 0; padding: 0 30px;
-    animation: breathe 4s ease-in-out infinite;
-  }
-  @keyframes breathe {
-    0%, 100% { text-shadow: 0 0 0 rgba(201,180,88,0); }
-    50% { text-shadow: 0 0 22px rgba(201,180,88,.35); }
-  }
-  .addendum {
-    margin-top: 60px; padding: 24px 26px;
-    border: 1px solid #2a2b2e; border-left: 2px solid var(--accent);
-    border-radius: 6px; font-size: 15px; color: #8a867e;
-  }
-  .addendum h2 { border: none; margin: 0 0 14px; padding: 0; font-size: 16px; }
-  .addendum h2::after { display: none; }
-  .addendum p { margin-bottom: 10px; }
-  footer {
-    margin-top: 80px; text-align: center; font-size: 14px;
-    font-family: Arial, sans-serif;
-  }
-  footer a { color: #9a958a; text-decoration: none; margin: 0 12px; transition: color .3s; }
-  footer a:hover { color: var(--accent); }
-  .copy { margin-top: 30px; color: #55524b; font-size: 13px; }
-  body.js .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s ease, transform .8s ease; }
-  body.js .reveal.visible { opacity: 1; transform: translateY(0); }
-  @media (prefers-reduced-motion: reduce) {
-    h1::before, h1::after, .arr, .epilogue { animation: none; }
-    body.js .reveal { opacity: 1; transform: none; transition: none; }
-    html { scroll-behavior: auto; }
-  }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Суперпозиционизм — философия о том, как человек формирует, определяет и изменяет собственные смыслы, цели и мировоззрение. Автор: Gilvild. Версия 1.6.">
+  <title>Суперпозиционизм — фундаментальная философия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101114;
+      --bg-soft: #17191e;
+      --panel: #1b1e24;
+      --text: #f0eee8;
+      --muted: #9c9da4;
+      --faint: #696c75;
+      --line: rgba(235, 235, 230, .13);
+      --accent: #c9ef72;
+      --accent-dark: #9cbd4a;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: 'Manrope', Arial, sans-serif;
+      --mono: 'DM Mono', monospace;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 15px; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    body.light-theme { color-scheme: light; --bg: #f0efe9; --bg-soft: #e7e6df; --panel: #e3e2da; --text: #17191b; --muted: #555963; --faint: #777a80; --line: rgba(20, 22, 24, .17); --accent: #526b16; --accent-dark: #718e28; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .skip-link { position: absolute; z-index: 20; top: -60px; left: 16px; padding: 10px 14px; background: var(--accent); color: #14160f; }
+    .skip-link:focus { top: 12px; }
+    .topbar { height: 76px; padding: 0 5.2vw; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); position: relative; z-index: 10; background: var(--bg); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 800; letter-spacing: .16em; }
+    .brand-mark { width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; position: relative; }
+    .brand-mark i { position: absolute; width: 13px; height: 13px; border: 1px solid var(--accent); border-radius: 50%; }
+    .brand-mark i:nth-child(1) { transform: translateX(-4px); }
+    .brand-mark i:nth-child(2) { transform: translateX(4px); }
+    .brand-mark i:nth-child(3) { width: 5px; height: 5px; background: var(--accent); border: 0; }
+    .desktop-nav { display: flex; gap: clamp(18px, 3vw, 46px); margin-left: auto; margin-right: 42px; }
+    .desktop-nav a, .mobile-nav a { color: var(--muted); font-size: 12px; transition: color .2s ease; }
+    .desktop-nav a:hover, .mobile-nav a:hover { color: var(--accent); }
+    .top-actions { display: flex; align-items: center; gap: 16px; }
+    .version-chip { color: var(--accent); border: 1px solid var(--line); padding: 4px 9px; font: 10px var(--mono); letter-spacing: .08em; }
+    .theme-toggle, .menu-toggle { width: 34px; height: 34px; background: transparent; border: 1px solid var(--line); color: var(--text); display: grid; place-items: center; cursor: pointer; }
+    .theme-toggle svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .moon-icon { display: none; }
+    .light-theme .sun-icon { display: none; }
+    .light-theme .moon-icon { display: block; }
+    .menu-toggle { display: none; padding: 8px; align-content: center; gap: 5px; }
+    .menu-toggle span { display: block; width: 16px; height: 1px; background: currentColor; }
+    .mobile-nav { position: absolute; z-index: 9; top: 76px; left: 0; right: 0; padding: 18px 6vw 24px; background: var(--bg-soft); border-bottom: 1px solid var(--line); }
+    .mobile-nav:not([hidden]) { display: grid; gap: 14px; }
+    .hero { min-height: 670px; height: min(780px, calc(100svh - 76px)); position: relative; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; padding: 50px 9vw 76px; overflow: hidden; }
+    .hero-grid { position: absolute; inset: 0; opacity: .21; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 76px 76px; mask-image: linear-gradient(90deg, black, transparent 88%); pointer-events: none; }
+    .hero-copy { z-index: 1; max-width: 690px; padding-top: 16px; }
+    .eyebrow, .section-kicker, .section-index, .hero-bottom, .art-label, .art-coordinate, .appendix-tag, .axiom > span, .appendix-ending > span, .final-phrase > span, .back-top, .footer > span { font-family: var(--mono); font-size: 9px; letter-spacing: .16em; }
+    .eyebrow { color: var(--accent); display: flex; align-items: center; gap: 12px; margin: 0 0 28px; }
+    .eyebrow-line { display: inline-block; height: 1px; width: 28px; background: var(--accent); }
+    h1, h2, h3, h4, p { margin-top: 0; }
+    h1, h2 { font-weight: 500; letter-spacing: -.065em; line-height: 1.02; }
+    h1 { font-size: clamp(56px, 7.3vw, 104px); margin-bottom: 28px; }
+    h1 em, h2 em { color: var(--accent); font-family: var(--serif); font-weight: 400; letter-spacing: -.06em; }
+    .hero-description { max-width: 510px; color: var(--muted); font-size: 15px; line-height: 1.85; }
+    .hero-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 13px; margin-top: 30px; color: var(--faint); font: 10px var(--mono); }
+    .hero-meta strong { color: var(--text); font-weight: 500; }
+    .meta-separator { width: 3px; height: 3px; border-radius: 50%; background: var(--accent); }
+    .hero-actions { display: flex; align-items: center; gap: 27px; margin-top: 36px; }
+    .button { min-height: 48px; display: inline-flex; align-items: center; gap: 24px; padding: 0 18px; font-size: 11px; font-weight: 800; transition: transform .2s, background .2s; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { color: #14160f; background: var(--accent); }
+    .button-primary:hover { background: var(--accent-dark); }
+    .text-link { display: inline-flex; gap: 12px; align-items: center; font-size: 11px; font-weight: 700; }
+    .text-link span { color: var(--accent); font-size: 16px; }
+    .hero-art { height: 500px; width: 100%; max-width: 550px; justify-self: end; position: relative; display: grid; place-items: center; }
+    .orbit { position: absolute; border: 1px solid rgba(201,239,114,.38); border-radius: 50%; transform: rotate(-31deg); }
+    .orbit-a { width: 330px; height: 450px; }
+    .orbit-b { width: 430px; height: 300px; transform: rotate(38deg); border-color: rgba(201,239,114,.23); }
+    .orbit-c { width: 465px; height: 465px; border-color: var(--line); }
+    .orbit-core { width: 130px; height: 130px; border: 1px solid var(--accent); border-radius: 50%; display: flex; flex-direction: column; justify-content: center; align-items: center; background: var(--bg); box-shadow: 0 0 75px rgba(201,239,114,.08); }
+    .orbit-core span { font: 9px var(--mono); color: var(--muted); letter-spacing: .18em; }
+    .orbit-core b { font: 48px var(--serif); color: var(--accent); font-weight: 400; line-height: 1.1; }
+    .art-label, .art-coordinate { position: absolute; color: var(--muted); font-size: 8px; }
+    .label-one { top: 12%; left: 17%; }
+    .label-two { top: 27%; right: 0; color: var(--accent); }
+    .label-three { bottom: 14%; left: 13%; }
+    .art-coordinate { bottom: 16%; right: 8%; }
+    .hero-bottom { position: absolute; bottom: 24px; left: 9vw; right: 9vw; display: flex; justify-content: space-between; color: var(--faint); font-size: 8px; }
+    .section-wrap { width: min(1120px, 82vw); margin: 0 auto; }
+    .section-index { display: flex; align-items: center; gap: 14px; color: var(--faint); font-size: 8px; }
+    .section-index > span:first-child { color: var(--accent); }
+    .index-rule { display: inline-block; height: 1px; width: 42px; background: var(--line); }
+    .intro-section { padding-top: 125px; padding-bottom: 140px; display: grid; grid-template-columns: 230px 1fr; gap: 36px; }
+    .intro-content { max-width: 820px; }
+    .section-kicker { color: var(--accent); margin-bottom: 20px; font-size: 8px; }
+    h2 { font-size: clamp(38px, 5vw, 64px); margin-bottom: 34px; }
+    .intro-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; max-width: 760px; }
+    .intro-columns p, .split-copy p, .feature-aside p, .consequence-copy p, .worldviews-grid p, .analogy-text > p:not(.section-kicker), .appendix-intro > p { color: var(--muted); font-size: 13px; line-height: 1.95; }
+    .definition-note { margin-top: 44px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 22px 0; display: flex; align-items: flex-start; gap: 20px; }
+    .note-symbol { color: var(--accent); font-size: 22px; }
+    .definition-note p { margin: 0; font-size: 14px; color: var(--muted); }
+    .definition-note strong { color: var(--text); font-weight: 600; }
+    .principles-section { background: var(--bg-soft); padding: 105px 0 120px; }
+    .light-index { color: #858891; }
+    .section-heading-row { margin: 70px 0 60px; display: flex; align-items: end; justify-content: space-between; gap: 40px; }
+    .section-heading-row h2 { margin: 0; }
+    .heading-aside { width: 265px; color: var(--muted); font-size: 12px; line-height: 1.9; margin: 0 3% 7px 0; }
+    .principle-list { border-top: 1px solid var(--line); }
+    .principle-card { min-height: 122px; display: grid; grid-template-columns: 75px 1fr 55px; gap: 20px; align-items: center; padding: 23px 10px 23px 4px; border-bottom: 1px solid var(--line); transition: padding .25s ease, background .25s ease; }
+    .principle-card:hover { padding-left: 15px; background: rgba(255,255,255,.018); }
+    .principle-number { color: var(--accent); font: 11px var(--mono); align-self: start; padding-top: 7px; }
+    .principle-card h3 { font-size: 18px; font-weight: 600; letter-spacing: -.035em; margin: 0 0 5px; }
+    .principle-card p { margin: 0; max-width: 680px; color: var(--muted); font-size: 12px; }
+    .principle-glyph { color: var(--accent); font: 33px var(--serif); text-align: center; opacity: .8; }
+    .split-section { padding-top: 125px; padding-bottom: 140px; display: grid; grid-template-columns: 230px 1fr; gap: 36px; }
+    .split-content { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; }
+    .split-content h2 { font-size: clamp(38px, 4.4vw, 58px); }
+    .split-copy { padding-top: 8px; }
+    .mini-quote { border-top: 1px solid var(--line); margin-top: 28px; padding-top: 15px; display: flex; gap: 13px; }
+    .mini-quote > span { color: var(--accent); font: 38px var(--serif); line-height: 1; }
+    .mini-quote p { color: var(--text); font: italic 17px/1.5 var(--serif); }
+    .dark-alt { background: #14171b; }
+    .feature-grid { display: grid; grid-template-columns: 230px 1.2fr .8fr; gap: 36px; align-items: start; }
+    .feature-main { padding-top: 3px; }
+    .feature-main h2 { font-size: clamp(38px, 4.2vw, 58px); }
+    .feature-aside { padding-top: 70px; }
+    .consequences-section { padding-top: 125px; padding-bottom: 140px; display: grid; grid-template-columns: 230px 1fr; gap: 36px; }
+    .consequences-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .consequences-grid h2 { font-size: clamp(38px, 4.2vw, 58px); }
+    .consequence-copy { padding-top: 9px; }
+    .outline-callout { border-left: 2px solid var(--accent); padding: 12px 0 12px 20px; margin-top: 28px; color: var(--text); font-size: 12px; line-height: 1.8; }
+    .analogy-section { background: var(--bg-soft); padding: 108px 0 120px; }
+    .analogy-grid { display: grid; grid-template-columns: 230px 1fr 1fr; gap: 36px; align-items: start; }
+    .analogy-text h2 { font-size: clamp(38px, 4.4vw, 58px); }
+    .analogy-visual { position: relative; min-height: 350px; display: grid; place-items: center; overflow: hidden; }
+    .wave { position: absolute; width: 290px; height: 290px; border: 1px solid rgba(201,239,114,.36); border-radius: 50%; }
+    .wave-1 { transform: scaleX(.48) rotate(34deg); }
+    .wave-2 { transform: scaleX(.72) rotate(-35deg); border-color: rgba(201,239,114,.25); }
+    .wave-3 { width: 220px; height: 220px; border-color: var(--line); }
+    .wave-point { width: 13px; height: 13px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 30px rgba(201,239,114,.65); }
+    .wave-caption { position: absolute; bottom: 8px; color: var(--faint); font: 8px var(--mono); letter-spacing: .14em; }
+    .worldviews-section { padding-top: 125px; padding-bottom: 140px; display: grid; grid-template-columns: 230px 1fr; gap: 36px; }
+    .worldviews-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+    .worldviews-grid h2 { font-size: clamp(38px, 4.2vw, 58px); }
+    .worldviews-grid > div { padding-top: 8px; }
+    .derivative-section { background: var(--bg-soft); padding: 105px 0 120px; }
+    .derivative-heading { margin: 70px 0 40px; display: flex; justify-content: space-between; align-items: end; gap: 30px; }
+    .derivative-heading h2 { margin: 0; font-size: clamp(38px, 4.7vw, 62px); }
+    .appendix-tag { color: var(--accent); border: 1px solid var(--line); padding: 12px 14px; line-height: 1.9; font-size: 8px; }
+    .appendix-intro { max-width: 740px; margin-left: 24%; }
+    .appendix-intro blockquote { margin: 27px 0; padding-left: 22px; border-left: 2px solid var(--accent); color: var(--text); font: 24px/1.45 var(--serif); }
+    .muted-note { color: var(--faint) !important; font-size: 11px !important; }
+    .axioms-title { display: flex; align-items: center; gap: 17px; margin-top: 85px; }
+    .axioms-title > span:first-child { color: var(--accent); font: 10px var(--mono); }
+    .axioms-title h3 { margin: 0; font-size: 18px; font-weight: 600; }
+    .axioms-title .index-rule { flex: 1; }
+    .axiom-grid { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin-top: 22px; }
+    .axiom { padding: 28px 30px; min-height: 200px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .axiom > span { color: var(--accent); font-size: 8px; }
+    .axiom h4 { margin: 13px 0 8px; font-size: 17px; }
+    .axiom p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.9; }
+    .consequences-title { margin-top: 72px; }
+    .conclusion-strip { margin-top: 22px; display: grid; grid-template-columns: 1fr .75fr; border: 1px solid var(--line); }
+    .conclusion-points { padding: 25px 32px; }
+    .conclusion-points p { color: var(--muted); font-size: 12px; margin: 0; padding: 9px 0 9px 20px; border-bottom: 1px solid var(--line); position: relative; }
+    .conclusion-points p:last-child { border-bottom: 0; }
+    .conclusion-points p::before { content: '—'; position: absolute; left: 0; color: var(--accent); }
+    .final-phrase { background: var(--bg); padding: 35px; display: flex; flex-direction: column; justify-content: center; }
+    .final-phrase > span { color: var(--faint); font-size: 8px; }
+    .final-phrase strong { display: block; margin-top: 20px; font: 44px/.98 var(--serif); font-weight: 400; letter-spacing: -.04em; }
+    .final-phrase em { color: var(--accent); margin-top: 8px; font: italic 30px var(--serif); }
+    .cycle-title { margin-top: 72px; }
+    .cycle-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; padding: 24px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin-top: 22px; }
+    .cycle-flow span { padding: 7px 10px; background: var(--bg); color: var(--muted); font-size: 10px; }
+    .cycle-flow b { color: var(--accent); font: 13px var(--mono); }
+    .cycle-note { max-width: 700px; margin: 15px 0 0; color: var(--faint); font-size: 11px; }
+    .terms-title { margin-top: 72px; }
+    .terms-list { margin: 22px 0 0; border-top: 1px solid var(--line); }
+    .terms-list > div { display: grid; grid-template-columns: 230px 1fr; gap: 25px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+    .terms-list dt { color: var(--text); font-size: 12px; font-weight: 700; }
+    .terms-list dd { margin: 0; color: var(--muted); font-size: 12px; }
+    .appendix-ending { margin-top: 70px; padding: 35px; border: 1px solid var(--line); text-align: center; }
+    .appendix-ending > span { color: var(--accent); font-size: 8px; }
+    .appendix-ending p { max-width: 620px; margin: 20px auto; color: var(--muted); font-size: 13px; }
+    .appendix-ending strong { font: 25px/1.35 var(--serif); font-weight: 400; }
+    .author-section { padding-top: 120px; padding-bottom: 125px; display: grid; grid-template-columns: 230px 1fr; gap: 36px; }
+    .author-card { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 34px 0; display: grid; grid-template-columns: 90px 1fr auto; align-items: center; gap: 28px; }
+    .author-monogram { width: 76px; height: 76px; display: grid; place-items: center; border: 1px solid var(--line); font: 50px var(--serif); color: var(--text); }
+    .author-monogram span { color: var(--accent); }
+    .author-info .section-kicker { margin-bottom: 6px; }
+    .author-info h2 { margin: 0 0 4px; font: 33px var(--serif); letter-spacing: -.04em; }
+    .author-info > p:not(.section-kicker) { color: var(--muted); font-size: 11px; margin-bottom: 14px; }
+    .author-side-note { color: var(--faint); font: 9px/2 var(--mono); text-align: right; letter-spacing: .1em; }
+    .author-side-note span { color: var(--accent); }
+    .closing-section { min-height: 440px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; overflow: hidden; background: var(--bg-soft); padding: 70px 20px; }
+    .closing-section .section-kicker { position: relative; z-index: 1; }
+    .closing-section h2 { position: relative; z-index: 1; font-size: clamp(52px, 7vw, 82px); margin: 15px 0 35px; }
+    .closing-orbit { position: absolute; width: 500px; height: 500px; border: 1px solid rgba(201,239,114,.14); border-radius: 50%; box-shadow: 0 0 0 80px rgba(201,239,114,.018), 0 0 0 160px rgba(201,239,114,.012); }
+    .back-top { position: relative; z-index: 1; color: var(--muted); border-bottom: 1px solid var(--accent); padding-bottom: 5px; }
+    .footer { min-height: 85px; padding: 20px 5.2vw; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .footer-brand { font-size: 9px; }
+    .footer > span { color: var(--faint); font-size: 7px; }
+    .main-idea-section { padding-top: 115px; padding-bottom: 125px; display: grid; grid-template-columns: 230px 1fr; gap: 36px; }
+    .main-idea-content { max-width: 760px; }
+    .main-idea-content h2 { font-size: clamp(42px, 5vw, 66px); }
+    .main-idea-content > p:not(.section-kicker) { max-width: 650px; color: var(--muted); font-size: 13px; line-height: 1.95; }
+    .main-idea-content .main-idea-last { color: var(--text) !important; border-left: 2px solid var(--accent); padding: 8px 0 8px 18px; margin-top: 28px; }
+    .appendix-extra { margin-top: 20px; }
+
+    @media (max-width: 900px) {
+      .desktop-nav { gap: 18px; margin-right: 22px; }
+      .desktop-nav a { font-size: 10px; }
+      .hero { padding-left: 7vw; padding-right: 7vw; grid-template-columns: 1fr .8fr; }
+      .hero-art { transform: scale(.85); transform-origin: center right; }
+      .section-wrap { width: 86vw; }
+      .intro-section, .split-section, .consequences-section, .worldviews-section, .author-section { grid-template-columns: 170px 1fr; gap: 24px; }
+      .feature-grid, .analogy-grid { grid-template-columns: 170px 1fr 1fr; gap: 24px; }
+      .terms-list > div { grid-template-columns: 180px 1fr; }
+    }
+    @media (max-width: 680px) {
+      html { scroll-padding-top: 72px; }
+      .topbar { height: 66px; padding: 0 5vw; }
+      .brand { font-size: 9px; letter-spacing: .12em; }
+      .desktop-nav { display: none; }
+      .top-actions { gap: 9px; }
+      .menu-toggle { display: grid; }
+      .mobile-nav { top: 66px; }
+      .hero { height: auto; min-height: 760px; display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; padding: 83px 7vw 70px; }
+      .hero-copy { padding: 0; }
+      .eyebrow { margin-bottom: 22px; font-size: 8px; }
+      h1 { font-size: clamp(52px, 14vw, 78px); margin-bottom: 22px; }
+      .hero-description { font-size: 13px; max-width: 460px; }
+      .hero-meta { gap: 9px; font-size: 8px; }
+      .hero-actions { flex-wrap: wrap; gap: 20px; margin-top: 25px; }
+      .hero-art { width: 100%; height: 270px; max-width: none; transform: scale(.68); transform-origin: center top; margin-top: 22px; margin-bottom: -95px; }
+      .orbit-a { width: 290px; height: 390px; }
+      .orbit-b { width: 370px; height: 260px; }
+      .orbit-c { width: 400px; height: 400px; }
+      .hero-bottom { left: 7vw; right: 7vw; font-size: 7px; }
+      .hero-bottom span:nth-child(2) { display: none; }
+      .section-wrap { width: 86vw; }
+      .intro-section, .split-section, .consequences-section, .worldviews-section, .author-section { display: block; padding-top: 82px; padding-bottom: 90px; }
+      .intro-content, .split-content, .consequences-grid, .worldviews-grid { margin-top: 42px; }
+      h2 { font-size: clamp(38px, 10vw, 54px); }
+      .intro-columns, .split-content, .consequences-grid, .worldviews-grid { grid-template-columns: 1fr; gap: 12px; }
+      .intro-columns p, .split-copy p, .feature-aside p, .consequence-copy p, .worldviews-grid p, .analogy-text > p:not(.section-kicker), .appendix-intro > p { font-size: 12px; }
+      .definition-note { margin-top: 28px; }
+      .principles-section, .derivative-section { padding: 82px 0 90px; }
+      .section-heading-row { margin: 48px 0 35px; display: block; }
+      .heading-aside { width: auto; max-width: 360px; margin-top: 24px; }
+      .principle-card { grid-template-columns: 36px 1fr 28px; gap: 12px; min-height: 118px; }
+      .principle-card h3 { font-size: 15px; }
+      .principle-card p { font-size: 11px; }
+      .principle-glyph { font-size: 25px; }
+      .feature-grid, .analogy-grid { display: block; }
+      .feature-main, .analogy-text { margin-top: 42px; }
+      .feature-aside { padding-top: 3px; max-width: 500px; }
+      .analogy-visual { min-height: 250px; margin-top: 25px; }
+      .derivative-heading { display: block; margin: 48px 0 30px; }
+      .appendix-tag { display: inline-block; margin-top: 24px; }
+      .appendix-intro { margin-left: 0; }
+      .appendix-intro blockquote { font-size: 21px; }
+      .axioms-title { margin-top: 58px; }
+      .axiom-grid { grid-template-columns: 1fr; }
+      .axiom { min-height: auto; padding: 23px; }
+      .conclusion-strip { grid-template-columns: 1fr; }
+      .conclusion-points { padding: 18px 22px; }
+      .final-phrase { min-height: 210px; }
+      .cycle-flow { gap: 6px; }
+      .cycle-flow span { font-size: 9px; }
+      .terms-list > div { grid-template-columns: 1fr; gap: 4px; }
+      .appendix-ending { padding: 27px 19px; }
+      .appendix-ending strong { font-size: 21px; }
+      .author-card { grid-template-columns: 65px 1fr; gap: 18px; margin-top: 40px; }
+      .author-monogram { width: 60px; height: 60px; font-size: 40px; }
+      .author-side-note { display: none; }
+      .footer { padding: 23px 5vw; flex-wrap: wrap; }
+      .footer > span:last-child { display: none; }
+      .closing-section { min-height: 350px; }
+      .main-idea-section { display: block; padding-top: 82px; padding-bottom: 90px; } 
+      .main-idea-content { margin-top: 42px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
 </head>
 <body>
-<canvas id="particles"></canvas>
-<div class="wrap">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
 
-<header>
-  <h1>СУПЕРПОЗИЦИОНИЗМ</h1>
-  <div class="subtitle">Философия опционального смысла</div>
-  <div class="author">Автор: <b>Gilvild</b> · Версия: канон · Дата: 15 октября 2026</div>
-</header>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Суперпозиционизм — на главную">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>СУПЕРПОЗИЦИОНИЗМ</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <a href="#definition">Философия</a>
+      <a href="#principles">Положения</a>
+      <a href="#appendix">Приложение А</a>
+      <a href="#author">Автор</a>
+    </nav>
+    <div class="top-actions">
+      <span class="version-chip">V 1.6</span>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему">
+        <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"/></svg>
+      </button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
 
-<nav>
-  <a href="#manifest">Манифест</a>
-  <a href="#dict">Словарь</a>
-  <a href="#addendum">Дополнение</a>
-</nav>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация" hidden>
+    <a href="#definition">Философия</a>
+    <a href="#principles">Основные положения</a>
+    <a href="#application">Применение</a>
+    <a href="#appendix">Приложение А</a>
+    <a href="#author">Автор</a>
+  </nav>
 
-<h2 id="manifest" class="reveal">Манифест</h2>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> ФИЛОСОФИЯ САМООПРЕДЕЛЕНИЯ</p>
+        <h1>Смысл не<br>обнаруживают.<br><em>Его выбирают.</em></h1>
+        <p class="hero-description">Суперпозиционизм описывает основу, на которой человек самостоятельно формирует, определяет и изменяет собственные смыслы, цели и мировоззрение.</p>
+        <div class="hero-meta">
+          <span>Автор <strong>Gilvild</strong></span>
+          <span class="meta-separator"></span>
+          <span>Версия <strong>1.6</strong></span>
+          <span class="meta-separator"></span>
+          <span>28.11.2026</span>
+        </div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#definition">Изучить философию <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#principles">Основные положения <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Абстрактная иллюстрация пересекающихся состояний смысла">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="orbit orbit-c"></div>
+        <div class="orbit-core"><span>СМЫСЛ</span><b>?</b></div>
+        <span class="art-label label-one">01 / ВОЗМОЖНОСТЬ</span>
+        <span class="art-label label-two">02 / ВЫБОР</span>
+        <span class="art-label label-three">03 / ИЗМЕНЕНИЕ</span>
+        <span class="art-coordinate">53°  •  21°</span>
+      </div>
+      <div class="hero-bottom"><span>01 — 10</span><span>ПРИНЦИП СВОБОДНОГО ОПРЕДЕЛЕНИЯ СМЫСЛА</span><span>↓ SCROLL</span></div>
+    </section>
 
-<p class="reveal"><b>О жанре.</b> Это не этика, не мораль и не инструкция. Суперпозиционизм - описательная система: она объясняет, как устроены воля, «хочу» и смысл. Она не говорит, как жить. «Всё можно» - констатация, а не разрешение: разрешения и запреты — тоже опциональные смыслы.</p>
+    <section class="intro-section section-wrap" id="definition">
+      <div class="section-index"><span>01</span><span class="index-rule"></span><span>ОПРЕДЕЛЕНИЕ</span></div>
+      <div class="intro-content">
+        <p class="section-kicker">ОСНОВНАЯ ИДЕЯ</p>
+        <h2>Человек сам решает,<br><em>что имеет значение.</em></h2>
+        <div class="intro-columns">
+          <p>Ни одна вещь, явление, действие или цель не обладают изначальным, заранее заданным смыслом. Смысл не обнаруживается в них как готовое свойство — он назначается самим человеком.</p>
+          <p>Человек может назначать смысл, изменять его или полностью отказываться от него. Суперпозиционизм не предлагает обязательного жизненного сценария, набора ценностей или единственно правильного мировоззрения.</p>
+        </div>
+        <div class="definition-note"><span class="note-symbol">✳</span><p>Суперпозиционизм не выбирает путь за человека.<br><strong>Он описывает основу, на которой человек может выбрать собственный.</strong></p></div>
+      </div>
+    </section>
 
-<p class="reveal"><b>О названии.</b> Суперпозиция в физике - состояние, в котором частица находится в нескольких состояниях одновременно, пока её не измерят. Измерили - осталась одна.</p>
+    <section class="principles-section" id="principles">
+      <div class="section-wrap">
+        <div class="section-index light-index"><span>02</span><span class="index-rule"></span><span>ОСНОВНЫЕ ПОЛОЖЕНИЯ</span></div>
+        <div class="section-heading-row">
+          <div>
+            <p class="section-kicker">ПЯТЬ ПРИНЦИПОВ</p>
+            <h2>Основа<br><em>суперпозиционизма.</em></h2>
+          </div>
+          <p class="heading-aside">Философия описывает возможность самостоятельно определять значение вещей и менять собственное отношение к ним.</p>
+        </div>
+        <div class="principle-list">
+          <article class="principle-card">
+            <span class="principle-number">01</span>
+            <div><h3>Отсутствие изначального смысла</h3><p>Ничто не обладает заранее заданным смыслом само по себе.</p></div>
+            <span class="principle-glyph" aria-hidden="true">○</span>
+          </article>
+          <article class="principle-card">
+            <span class="principle-number">02</span>
+            <div><h3>Самоопределение</h3><p>Человек самостоятельно определяет, что имеет для него значение.</p></div>
+            <span class="principle-glyph" aria-hidden="true">⌖</span>
+          </article>
+          <article class="principle-card">
+            <span class="principle-number">03</span>
+            <div><h3>Свобода изменения</h3><p>Любой назначенный смысл можно изменить или отменить в любой момент. Для этого не требуется сохранять последовательность или постоянство.</p></div>
+            <span class="principle-glyph" aria-hidden="true">↺</span>
+          </article>
+          <article class="principle-card">
+            <span class="principle-number">04</span>
+            <div><h3>Адаптивность</h3><p>Индивидуальные смыслы могут свободно применяться и изменяться в соответствии с меняющимися взглядами и потребностями человека.</p></div>
+            <span class="principle-glyph" aria-hidden="true">⌁</span>
+          </article>
+          <article class="principle-card">
+            <span class="principle-number">05</span>
+            <div><h3>Отсутствие обязательного следования</h3><p>Человек не обязан придерживаться суперпозиционизма. Он может сформировать собственные взгляды, выбрать другую философию или не следовать никакой философской системе.</p></div>
+            <span class="principle-glyph" aria-hidden="true">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
 
-<p class="reveal">Я перенёс этот образ на смысл. Любая вещь, поступок, жизнь стоит в двух состояниях сразу: «смысла нет» и «смысл есть». Щёлкает не прибор. Щёлкает воля. Захотел - смысл появился. Пресытился - вещь вернулась в неопределённость.</p>
+    <section class="split-section section-wrap" id="application">
+      <div class="section-index"><span>03</span><span class="index-rule"></span><span>ПРИМЕНЕНИЕ</span></div>
+      <div class="split-content">
+        <div>
+          <p class="section-kicker">НЕ ЗАМКНУТАЯ СИСТЕМА</p>
+          <h2>Основа, а не<br><em>готовый сценарий.</em></h2>
+        </div>
+        <div class="split-copy">
+          <p>Суперпозиционизм может служить основой, на которой человек выстраивает собственное мировоззрение и другие системы взглядов. Его можно использовать самостоятельно, сочетать с другими философскими направлениями или развивать на его основе отдельные учения.</p>
+          <p>Сочетание нескольких философских систем не гарантирует их логической совместимости. Если положения систем противоречат друг другу, это противоречие остаётся отдельной проблемой, которую необходимо учитывать.</p>
+          <div class="mini-quote"><span>«</span><p>Человек может не только создавать смысл, но и менять его, отменять или вовсе не назначать.</p></div>
+          <p>От многих экзистенциалистских подходов суперпозиционизм отличается акцентом на опциональности смысла: человек может не только создавать смысл, но и менять его, отменять или вовсе не назначать. При этом от человека не требуется постоянная приверженность выбранному смыслу.</p>
+        </div>
+      </div>
+    </section>
 
-<p class="reveal"><b>Суть.</b> Смысл не лежит в вещах. Его включают. Или не включают.</p>
+    <section class="principles-section dark-alt" id="independence">
+      <div class="section-wrap feature-grid">
+        <div class="section-index light-index"><span>04</span><span class="index-rule"></span><span>НЕЗАВИСИМОСТЬ ОТ ПРИЗНАНИЯ</span></div>
+        <div class="feature-main">
+          <p class="section-kicker">ПРИНЦИП НЕ ЗАВИСИТ ОТ НАЗВАНИЯ</p>
+          <h2>Чтобы выбирать смысл,<br><em>необязательно знать<br>это слово.</em></h2>
+        </div>
+        <div class="feature-aside"><p>Люди самостоятельно выбирают смыслы и определяют их значение, даже не зная о суперпозиционизме.</p><p>Суперпозиционизм не утверждает, что создаёт эту человеческую способность. Он описывает и систематизирует принцип, который человек уже может применять.</p></div>
+      </div>
+    </section>
 
-<p class="axiom reveal"><b>Аксиома 0 (желание).</b> «Хочу» - первичный факт. Откуда оно взялось и почему такое - вопрос вне системы. Оно есть.</p>
+    <section class="consequences-section section-wrap" id="consequences">
+      <div class="section-index"><span>05</span><span class="index-rule"></span><span>ОТВЕТСТВЕННОСТЬ И ПОСЛЕДСТВИЯ</span></div>
+      <div class="consequences-grid">
+        <div><p class="section-kicker">ВАЖНОЕ РАЗЛИЧИЕ</p><h2>Смысл и действие —<br><em>не одно и то же.</em></h2></div>
+        <div class="consequence-copy"><p>Суперпозиционизм не оценивает назначаемые человеком смыслы как правильные или неправильные, хорошие или плохие.</p><p>Однако отсутствие такой оценки не отменяет последствий поступков. Действия человека могут влиять на других людей, а также иметь социальные и юридические последствия.</p><div class="outline-callout">Возможность самостоятельно определять значение чего-либо не означает отсутствия ответственности за собственные поступки.</div></div>
+      </div>
+    </section>
 
-<p class="axiom reveal"><b>Аксиома 1 (пустота).</b> Ничто не имеет смысла само по себе.</p>
+    <section class="analogy-section">
+      <div class="section-wrap analogy-grid">
+        <div class="section-index light-index"><span>06</span><span class="index-rule"></span><span>АНАЛОГИЯ С СУПЕРПОЗИЦИЕЙ</span></div>
+        <div class="analogy-text"><p class="section-kicker">МЕТАФОРА, НЕ ФИЗИЧЕСКИЙ ЗАКОН</p><h2>До выбора —<br><em>пространство<br>возможностей.</em></h2><p>Название и некоторые идеи суперпозиционизма используют аналогию с квантовой суперпозицией. Эта аналогия является метафорой, а не утверждением о буквальном применении квантовой физики к человеческому сознанию.</p><p>Пока смысл не назначен, он условно находится в состоянии «суперпозиции». Назначение смысла можно сравнить с измерением, после которого определяется конкретное значение.</p></div>
+        <div class="analogy-visual" aria-hidden="true"><div class="wave wave-1"></div><div class="wave wave-2"></div><div class="wave wave-3"></div><div class="wave-point"></div><span class="wave-caption">POSSIBILITY → CHOICE</span></div>
+      </div>
+    </section>
 
-<p class="axiom reveal"><b>Аксиома 2 (назначение).</b> Смысл - акт воли: включается желанием, снимается пресыщением.</p>
+    <section class="worldviews-section section-wrap" id="worldviews">
+      <div class="section-index"><span>07</span><span class="index-rule"></span><span>РЕЛИГИЯ И МИРОВОЗЗРЕНИЯ</span></div>
+      <div class="worldviews-grid"><h2>Без обязательного<br><em>отношения.</em></h2><div><p>Суперпозиционизм не предназначен для доказательства или опровержения существования Бога и других религиозных положений. Он не устанавливает обязательного отношения к религиозным убеждениям.</p><p>Человек самостоятельно решает, придерживаться ли ему религии и сочетать ли её положения со своим мировоззрением. Суперпозиционизм не требует отказываться от других философий, религий или взглядов.</p></div></div>
+    </section>
 
-<p class="axiom reveal"><b>Аксиома 3 (прозрачность долга).</b> Всё, что требует «так надо», - чужой включённый смысл.</p>
+    <section class="derivative-section" id="appendix">
+      <div class="section-wrap">
+        <div class="section-index light-index"><span>08</span><span class="index-rule"></span><span>ПРОИЗВОДНЫЕ УЧЕНИЯ</span></div>
+        <div class="derivative-heading"><div><p class="section-kicker">ПРИЛОЖЕНИЕ А</p><h2>Философия<br><em>опционального смысла.</em></h2></div><div class="appendix-tag">ПРОИЗВОДНОЕ УЧЕНИЕ<br>НЕОБЯЗАТЕЛЬНАЯ ЧАСТЬ</div></div>
+        <div class="appendix-intro"><p>Философия опционального смысла — производное учение суперпозиционизма, описывающее возможность назначать и отменять смыслы вещей, действий и явлений по собственному желанию.</p><blockquote>Смысл не лежит в вещах.<br>Его включают. Или не включают.</blockquote><p class="muted-note">Это учение не является обязательной частью суперпозиционизма и не представляет собой инструкцию к жизни.</p></div>
 
-<p class="reveal"><b>Следствия.</b> «Всё можно» - не разрешение, констатация. Хочешь правила - включай.</p>
+        <div class="axioms-title"><span>А.2</span><h3>Аксиомы</h3><span class="index-rule"></span></div>
+        <div class="axiom-grid">
+          <article class="axiom"><span>АКСИОМА 0</span><h4>Желание</h4><p>«Я хочу» — исходный факт, с которого может начаться назначение смысла. Происхождение самого желания находится за пределами данной системы.</p></article>
+          <article class="axiom"><span>АКСИОМА 1</span><h4>Пустота</h4><p>Ничто не обладает смыслом изначально.</p></article>
+          <article class="axiom"><span>АКСИОМА 2</span><h4>Назначение</h4><p>Смысл является результатом волевого решения. Желание побуждает назначить смысл, а насыщение — когда желание исчерпано или смысл наскучил — приводит к его отмене.</p></article>
+          <article class="axiom"><span>АКСИОМА 3</span><h4>Прозрачность обязательств</h4><p>Слова «должен» и «обязан», а также правила и требования, могут рассматриваться как смыслы или установки, назначенные кем-либо. Человек может принять такие установки, но само по себе чужое требование не делает их обязательными для всех. Отказ от принятия правила не отменяет возможных социальных или юридических последствий.</p></article>
+        </div>
 
-<p class="reveal"><b>Страдание:</b> Смысл опционален. Боль нет.</p>
+        <div class="axioms-title consequences-title"><span>А.3</span><h3>Следствия</h3><span class="index-rule"></span></div>
+        <div class="conclusion-strip">
+          <div class="conclusion-points"><p>Смысл можно назначить практически чему угодно.</p><p>Назначенный смысл можно отменить.</p><p>Правила и запреты также могут получать назначенные человеком смыслы.</p><p>Свобода выбора смысла не означает автоматического разрешения на любое действие.</p><p>Отсутствие смысла не означает отсутствия последствий.</p></div>
+          <div class="final-phrase"><span>КЛЮЧЕВОЕ РАЗЛИЧИЕ</span><strong>Смысл<br>опционален.</strong><em>Боль — нет.</em></div>
+        </div>
 
-<p class="reveal"><b>Цикл суперпозициониста.</b></p>
-<div class="cycle reveal">выключено <span class="arr" style="animation-delay:0s">→</span> скука <span class="arr" style="animation-delay:.45s">→</span> желание нового <span class="arr" style="animation-delay:.9s">→</span> включено <span class="arr" style="animation-delay:1.35s">→</span> прожито <span class="arr" style="animation-delay:1.8s">→</span> пресыщение <span class="arr" style="animation-delay:2.25s">→</span> выключено <span class="arr" style="animation-delay:2.7s">→</span> и по кругу.</div>
+        <div class="axioms-title cycle-title"><span>А.4</span><h3>Цикл смысла</h3><span class="index-rule"></span></div>
+        <div class="cycle-flow" aria-label="Цикл смысла">
+          <span>Отсутствие смысла</span><b>→</b><span>Скука</span><b>→</b><span>Желание</span><b>→</b><span>Назначение смысла</span><b>→</b><span>Проживание смысла</span><b>→</b><span>Насыщение</span><b>→</b><span>Отмена смысла</span><b>→</b><span>Отсутствие смысла</span>
+        </div>
+        <p class="cycle-note">Этот цикл не является обязательным. Он может выглядеть по-разному у разных людей и не обязан повторяться в одинаковом порядке.</p>
 
-<h2 id="dict" class="reveal">Словарь</h2>
+        <div class="axioms-title"><span>А.5</span><h3>Когда желание не возникает</h3><span class="index-rule"></span></div>
+        <div class="appendix-intro appendix-extra">
+          <p>Человек не обязан постоянно испытывать желания, ставить цели или искать новые смыслы. Усталость, выгорание, болезни и другие сложные состояния могут затруднять появление желаний и постановку целей.</p>
+          <p>Это не является опровержением философии или личным поражением человека. В некоторых ситуациях может потребоваться поддержка.</p>
+          <p>Философия опционального смысла не обещает постоянной мотивации и не требует от человека непрерывно находить себе занятия или цели.</p>
+        </div>
 
-<ul class="dict reveal">
-  <li>Суперпозиционизм - учение про то, что смысл существует только как акт воли.</li>
-  <li>Суперпозиционист - тот, кто включает и выключает смыслы по желанию.</li>
-  <li>Опциональный смысл - смысл как опция: подключается желанием, снимается пресыщением, в вещах не хранится. Акт воли один, проявления разные: смысл-цель, смысл-значимость.</li>
-  <li>Суперпозиция смысла - состояние вещи до акта воли: смысла нет и смысл есть одновременно.</li>
-  <li>Измерение - акт воли, схлопывающий суперпозицию: назначение или снятие смысла.</li>
-</ul>
+        <div class="axioms-title terms-title"><span>А.6</span><h3>Термины</h3><span class="index-rule"></span></div>
+        <dl class="terms-list">
+          <div><dt>Суперпозиционист</dt><dd>Человек, который осознанно применяет принцип самостоятельного назначения, изменения или отмены смыслов.</dd></div>
+          <div><dt>Опциональный смысл</dt><dd>Смысл, который человек может принять, изменить или отменить по собственному желанию; он не является неизменным свойством вещи.</dd></div>
+          <div><dt>Суперпозиция смысла</dt><dd>Метафорическое состояние, в котором смысл ещё не назначен.</dd></div>
+          <div><dt>Измерение</dt><dd>Метафора волевого назначения или определения смысла.</dd></div>
+        </dl>
+        <div class="appendix-ending"><span>А.7 / ЗАКЛЮЧЕНИЕ</span><p>Человек может назначать и отменять смыслы, не превращая эту возможность в обязанность.</p><strong>Эта философия имеет смысл ровно тогда,<br>когда человек сам этого захочет.</strong></div>
+      </div>
+    </section>
 
-<div class="epilogue reveal">Эпилог. Эта философия имеет смысл ровно тогда, когда ты этого захочешь.</div>
+    <section class="main-idea-section section-wrap" id="main-idea">
+      <div class="section-index"><span>10</span><span class="index-rule"></span><span>ГЛАВНАЯ ИДЕЯ</span></div>
+      <div class="main-idea-content">
+        <p class="section-kicker">НЕ ГОТОВЫЙ ОТВЕТ, А ОСНОВА ВЫБОРА</p>
+        <h2>Суперпозиционизм<br>не выбирает путь<br><em>за человека.</em></h2>
+        <p>Он описывает основу, на которой человек может самостоятельно выбирать, создавать, изменять и отменять смыслы. Человеку не обязательно принимать готовые ценности или следовать чужим представлениям о том, что должно иметь значение.</p>
+        <p class="main-idea-last">Он описывает основу, на которой человек может выбрать собственный путь.</p>
+      </div>
+    </section>
 
-<h2 id="addendum" class="reveal">Дополнение</h2>
+    <section class="author-section section-wrap" id="author">
+      <div class="section-index"><span>09</span><span class="index-rule"></span><span>АВТОРСТВО И ВЕРСИЯ</span></div>
+      <div class="author-card"><div class="author-monogram">G<span>.</span></div><div class="author-info"><p class="section-kicker">АВТОР ФИЛОСОФИИ</p><h2>Gilvild</h2><p>Суперпозиционизм · Версия 1.6 · 28 ноября 2026 года</p><a class="text-link" href="https://teletype.in/@gilvild/Superpozicionizm" target="_blank" rel="noopener noreferrer">Оригинальная публикация <span aria-hidden="true">↗</span></a></div><div class="author-side-note">ИДЕИ МОГУТ<br>ИЗМЕНЯТЬСЯ.<br><span>СМЫСЛ ТОЖЕ.</span></div></div>
+    </section>
 
-<div class="addendum reveal">
-  <p>Текст зафиксирован. Дальше он не меняется: новые мысли идут приложениями, а не правками канона.</p>
-  <p>Есть состояния, где воля заедает: усталость, выгорание, болезнь, депрессия. Это факт о состоянии владельца, а не крах системы: неисправный рубильник не отменяет того, как устроены рубильники. В тяжёлом состоянии «пофиг» - легитимная фаза, а не поражение. Ловушка для желания ставится и позже - а пока воля офлайн, ловушки ставит кто-то другой: среда, люди, терапия. Это разрешено системой, а не запрещено ею.</p>
-  <p>Система не обещает волю каждый день. Она обещает, что воля твоего желания принадлежит тебе. Обещание держится и в плохие дни.</p>
-</div>
+    <section class="closing-section"><div class="closing-orbit" aria-hidden="true"></div><p class="section-kicker">СУПЕРПОЗИЦИОНИЗМ</p><h2>Смысл начинается<br>с <em>выбора.</em></h2><a href="#top" class="back-top">В НАЧАЛО ↑</a></section>
+  </main>
 
-<footer>
-  <a href="https://pikabu.ru/@Gilvild">Пикабу</a>
-  <a href="https://www.tiktok.com/@gilvild">TikTok</a>
-</footer>
+  <footer class="footer"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>СУПЕРПОЗИЦИОНИЗМ</span></a><span>© Gilvild · Версия 1.6</span><span>СОЗДАНО ДЛЯ ИЗУЧЕНИЯ ИДЕЙ</span></footer>
 
-<div class="copy">© 2026 Gilvild · Суперпозиционизм · Философия опционального смысла</div>
+  <script>
+    (() => {
+      const body = document.body;
+      const themeToggle = document.getElementById('themeToggle');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileNav = document.getElementById('mobileNav');
 
-</div>
-
-<script>
-(function () {
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.body.classList.add('js');
-
-  var targets = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window && !reduced) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
-      });
-    }, { threshold: 0.08 });
-    targets.forEach(function (t) { io.observe(t); });
-  } else {
-    targets.forEach(function (t) { t.classList.add('visible'); });
-  }
-
-  var h1 = document.querySelector('h1');
-  h1.addEventListener('click', function () { h1.classList.toggle('collapsed'); });
-
-  if (!reduced) {
-    var c = document.getElementById('particles'), ctx = c.getContext('2d'), P = [];
-    function size() { c.width = innerWidth; c.height = innerHeight; }
-    size(); addEventListener('resize', size);
-    for (var i = 0; i < 34; i++) {
-      P.push({
-        x: Math.random() * innerWidth, y: Math.random() * innerHeight,
-        r: 1 + Math.random() * 2, a: 0.04 + Math.random() * 0.1,
-        vx: (Math.random() - 0.5) * 0.15, vy: -0.05 - Math.random() * 0.15
-      });
-    }
-    (function draw() {
-      ctx.clearRect(0, 0, c.width, c.height);
-      for (var j = 0; j < P.length; j++) {
-        var p = P[j];
-        p.x += p.vx; p.y += p.vy;
-        if (p.y < -5) { p.y = c.height + 5; p.x = Math.random() * c.width; }
-        if (p.x < -5) p.x = c.width + 5;
-        if (p.x > c.width + 5) p.x = -5;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r, 0, 6.283);
-        ctx.fillStyle = 'rgba(216,213,207,' + p.a + ')';
-        ctx.fill();
+      if (themeToggle) {
+        themeToggle.addEventListener('click', () => {
+          const isLight = body.classList.toggle('light-theme');
+          themeToggle.setAttribute('aria-label', isLight ? 'Включить тёмную тему' : 'Включить светлую тему');
+        });
       }
-      requestAnimationFrame(draw);
+
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener('click', () => {
+          const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+          menuToggle.setAttribute('aria-expanded', String(!isOpen));
+          menuToggle.setAttribute('aria-label', isOpen ? 'Открыть меню' : 'Закрыть меню');
+          mobileNav.hidden = isOpen;
+        });
+
+        mobileNav.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileNav.hidden = true;
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'Открыть меню');
+          });
+        });
+      }
     })();
-  }
-})();
-</script>
+  </script>
 </body>
 </html>
